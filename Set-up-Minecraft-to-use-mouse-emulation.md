@@ -1,3 +1,7 @@
+This page relates to the older EyeMine classic edition. If you're installing the latest version, please see the documentation at the [EyeMine wiki](https://github.com/SpecialEffect/EyeMine/wiki) instead.
+
+***
+
 # Set up Minecraft to use mouse emulation
 
 If you are controlling EyeMine by using mouse emulation - i.e. setting up your eye tracker software to move the cursor to follow your gaze, then you need to change a setting in Minecraft.

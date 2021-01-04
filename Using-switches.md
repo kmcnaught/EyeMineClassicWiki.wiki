@@ -1,3 +1,7 @@
+This page relates to the older EyeMine classic edition. If you're installing the latest version, please see the documentation at the [EyeMine wiki](https://github.com/SpecialEffect/EyeMine/wiki) instead.
+
+***
+
 If you can operate one or more switches, you can combine eye gaze with switch control for easier interaction. There are a few options depending on your preferences.
 
 ## Option 1: single switch for mining/building

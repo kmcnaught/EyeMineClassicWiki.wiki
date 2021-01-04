@@ -1,3 +1,7 @@
+This page relates to the older EyeMine classic edition. If you're installing the latest version, please see the documentation at the [EyeMine wiki](https://github.com/SpecialEffect/EyeMine/wiki) instead.
+
+***
+
 ### When I try to run Minecraft I get an error "Failed to download file" 
 
 This is a known Minecraft bug, see <a href="https://github.com/SpecialEffect/EyeMine/wiki/Error:-%22Failed-to-download-file%22">Instructions for Error: "Failed to download file"</a> for how to fix this.

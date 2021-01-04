@@ -1,3 +1,7 @@
+This page relates to the older EyeMine classic edition. If you're installing the latest version, please see the documentation at the [EyeMine wiki](https://github.com/SpecialEffect/EyeMine/wiki) instead.
+
+***
+
 If you plan to modify the keyboards yourself, you will first need to make a local copy of them. 
 
 ## Setup

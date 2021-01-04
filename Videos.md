@@ -1,3 +1,7 @@
+This page relates to the older EyeMine classic edition. If you're installing the latest version, please see the documentation at the [EyeMine wiki](https://github.com/SpecialEffect/EyeMine/wiki) instead.
+
+***
+
 # Introducing EyeMine
 
 [![YouTube demo](https://github.com/SpecialEffect/EyeMine/wiki/images/promo.png)](https://www.youtube.com/watch?v=YgibEGdjt9Y&vq=hd1080 "EyeMine promo on youtube")

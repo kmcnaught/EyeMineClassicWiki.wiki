@@ -1,3 +1,7 @@
+This page relates to the older EyeMine classic edition. If you're installing the latest version, please see the documentation at the [EyeMine wiki](https://github.com/SpecialEffect/EyeMine/wiki) instead.
+
+***
+
 To use a MyGaze assistive eye tracker with EyeMine, you need to use the EyeMouse Play app from SMI to control the mouse, and then tell EyeMine and Minecraft that you want them to use mouse emulation as input.
 
 All of the setup steps are shown more clearly in the full introductory video below. 

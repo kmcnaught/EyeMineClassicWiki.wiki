@@ -1,3 +1,7 @@
+This page relates to the older EyeMine classic edition. If you're installing the latest version, please see the documentation at the [EyeMine wiki](https://github.com/SpecialEffect/EyeMine/wiki) instead.
+
+***
+
 Any eye tracker from the Tobii gaming range should work with EyeMine. See [Tobii gaming](https://tobiigaming.com/getstarted/) for more information.
 
 ## Install the Tobii Eye Tracking engine

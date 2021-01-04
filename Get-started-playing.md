@@ -1,3 +1,7 @@
+This page relates to the older EyeMine classic edition. If you're installing the latest version, please see the documentation at the [EyeMine wiki](https://github.com/SpecialEffect/EyeMine/wiki) instead.
+
+***
+
 If you have already installed everything according to the [[Installation|Installation]] guide, and your eye tracker is working with EyeMine then you are ready to play Minecraft.
 
 [![YouTube demo](https://github.com/SpecialEffect/EyeMine/wiki/images/first_time_tobii.png)](https://www.youtube.com/watch?v=G2xEvNjTEE4&vq=hd1080 "Tobii demo video on Youtube")

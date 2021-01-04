@@ -1,3 +1,7 @@
+This page relates to the older EyeMine classic edition. If you're installing the latest version, please see the documentation at the [EyeMine wiki](https://github.com/SpecialEffect/EyeMine/wiki) instead.
+
+***
+
 If you already have Minecraft installed and want to keep all your settings, you may wish to install the EyeMine mod and worlds manually rather than using the supplied script _install_specialeffect_mods.bat_. You will also have to follow these instructions if you have installed Minecraft into a custom location. 
 
 To install EyeMine you should follow all the instructions on the [[Installation|Installation]] page, except for the section **Eye Gaze mods and custom setup**. Instead, do the following:

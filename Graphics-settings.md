@@ -1,3 +1,7 @@
+This page relates to the older EyeMine classic edition. If you're installing the latest version, please see the documentation at the [EyeMine wiki](https://github.com/SpecialEffect/EyeMine/wiki) instead.
+
+***
+
 Minecraft is quite graphics-intensive, so if you have an older PC it might struggle. By default, the EyeMine installation will change the Minecraft settings to speed things up at the cost of slight reduction in graphics quality
 
 ### If Minecraft is still slow/glitchy

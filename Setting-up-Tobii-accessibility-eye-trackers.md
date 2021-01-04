@@ -1,3 +1,7 @@
+This page relates to the older EyeMine classic edition. If you're installing the latest version, please see the documentation at the [EyeMine wiki](https://github.com/SpecialEffect/EyeMine/wiki) instead.
+
+***
+
 If you're using a Tobii Dynavox eye tracker (e.g. PCEye Go, PCEye Mini, PCEye Plus, EyeMobile, EyeMobile Mini, EyeMobile Plus, ...), you should already have a *Windows Control* application. There are two versions of this; it's important to know which you are using as it will dictate whether you can use your eye tracker directly in EyeMine or whether you need to use mouse emulation.
 
 ## New Windows Control 2 app

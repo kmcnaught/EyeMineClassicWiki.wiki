@@ -1,3 +1,7 @@
+This page relates to the older EyeMine classic edition. If you're installing the latest version, please see the documentation at the [EyeMine wiki](https://github.com/SpecialEffect/EyeMine/wiki) instead.
+
+***
+
 EyeMine supports many of the eye trackers from Tobii, including the low cost Tobii Eye Tracker 4C or Tobii EyeX as well as their assistive products such as PCEyeGo and PCEyeMini. (the full list can be found at [Supported eyetrackers](Supported-eyetrackers))
 
 Regardless which Tobii eye tracker you are using, you will need to install the Tobii Eye Tracking Engine from Tobii before EyeMine can communicate with the eye tracker. This can be downloaded from the [Tobii website](https://tobiigaming.com/getstarted/)

@@ -1,3 +1,7 @@
+This page relates to the older EyeMine classic edition. If you're installing the latest version, please see the documentation at the [EyeMine wiki](https://github.com/SpecialEffect/EyeMine/wiki) instead.
+
+***
+
 EyeMine works directly with several different eye trackers, and can be made compatible with any eye tracker that can be used to control the mouse.  
 
 Details of how to set up your eye tracker are at [Setting up your eyetracker](Setting-up-your-eyetracker).

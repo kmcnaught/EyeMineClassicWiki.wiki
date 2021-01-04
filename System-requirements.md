@@ -1,3 +1,7 @@
+This page relates to the older EyeMine classic edition. If you're installing the latest version, please see the documentation at the [EyeMine wiki](https://github.com/SpecialEffect/EyeMine/wiki) instead.
+
+***
+
 
 - You need a Windows PC running at least Windows 7.
 - Your computer must have the minimum spec for Minecraft: [Minecraft requirements](https://help.mojang.com/customer/en/portal/articles/325948-minecraft-system-requirements) 

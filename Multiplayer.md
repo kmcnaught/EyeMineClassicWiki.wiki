@@ -1,3 +1,7 @@
+This page relates to the older EyeMine classic edition. If you're installing the latest version, please see the documentation at the [EyeMine wiki](https://github.com/SpecialEffect/EyeMine/wiki) instead.
+
+***
+
 You can play Minecraft with a friend either by sharing the controls or by both playing as separate players in the same world.
 
 ## Collaborative playing

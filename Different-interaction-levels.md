@@ -1,3 +1,7 @@
+This page relates to the older EyeMine classic edition. If you're installing the latest version, please see the documentation at the [EyeMine wiki](https://github.com/SpecialEffect/EyeMine/wiki) instead.
+
+***
+
 When you launch EyeMine you will see several options to suit your eye gaze abilities. If you are not already an expert eyegaze user it is recommended that you start with the simpler keyboards and work your way up to the more advanced keyboards.
 
 ## Basic interaction

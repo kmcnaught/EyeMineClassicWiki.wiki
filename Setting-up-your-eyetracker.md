@@ -1,3 +1,7 @@
+This page relates to the older EyeMine classic edition. If you're installing the latest version, please see the documentation at the [EyeMine wiki](https://github.com/SpecialEffect/EyeMine/wiki) instead.
+
+***
+
 EyeMine can be used in one of two ways - either working directly with your eye tracker, if supported, or using mouse emulation, where you control the mouse cursor with your eye tracker and then EyeMine is controlled using the mouse. If you've tried cursor control before and found it a bit wobbly and distracting, don't worry - you won't see the cursor when playing with EyeMine. 
 
 If you are using EyeMine via mouse emulation, you need to change the setup in Minecraft in Mods -> Eye Gaze -> Config -> Basic options, where you need to set **Enable mouse emulation compatibility mode = true**. See [a video of setting Minecraft's mouse emulation compatibility mode](https://www.useloom.com/share/a3b10761af4e491aa4bcd15565cb23b4).

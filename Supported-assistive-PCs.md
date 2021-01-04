@@ -1,3 +1,7 @@
+This page relates to the older EyeMine classic edition. If you're installing the latest version, please see the documentation at the [EyeMine wiki](https://github.com/SpecialEffect/EyeMine/wiki) instead.
+
+***
+
 If you have an all-in-one PC or communication device that is running Windows, then in theory it should be compatible with EyeMine so long as the computer specification is high enough, as detailed at [System requirements](System-requirements). Some older assistive PCs may unfortunately be too low in spec for Minecraft.
 
 Since it is not always easy to find out the specification of an older assistive device, we are collating a list of our users' experience with common devices.

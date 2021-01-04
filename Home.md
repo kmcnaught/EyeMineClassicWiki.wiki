@@ -1,3 +1,7 @@
+This page relates to the older EyeMine classic edition. If you're installing the latest version, please see the documentation at the [EyeMine wiki](https://github.com/SpecialEffect/EyeMine/wiki) instead.
+
+***
+
 Welcome to the EyeMine wiki!
 
 EyeMine is a project that allows you to play Minecraft using only eye control. It involves an assistive keyboard (EyeMine) as well as a custom mod that makes makes a few small changes behind the scenes to make Minecraft more accessible.
